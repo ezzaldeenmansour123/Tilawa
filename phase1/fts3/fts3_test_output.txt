@@ -1,0 +1,60 @@
+lexicon Quran surfaces=14659 bases=10891; tafsir surfaces=77587
+ayahs=6236  text_sha256=c6cabe5968c8036b212377c775dae622d693944e1a100e67854f86c544bc860c
+extra originals (absorbed QAC words): 0
+بالصلاه            oldQ=63    oldT=340   oldU=340   | GTq=63    newQ=63    missQ=0 remQ=0 | GTt=340   newT=340   missT=0 | newU=340   tQ=2.71/2.94 tT=67.54/68.71 ms
+والمؤمنين          oldQ=137   oldT=823   oldU=823   | GTq=142   newQ=142   missQ=0 remQ=0 | GTt=829   newT=829   missT=0 | newU=829   tQ=4.87/5.46 tT=150.54/160.56 ms
+فالغيب             oldQ=48    oldT=140   oldU=140   | GTq=48    newQ=48    missQ=0 remQ=0 | GTt=140   newT=140   missT=0 | newU=140   tQ=2.81/3.50 tT=33.06/37.42 ms
+للصابرين           oldQ=15    oldT=24    oldU=24    | GTq=15    newQ=15    missQ=0 remQ=0 | GTt=24    newT=24    missT=0 | newU=24    tQ=2.14/2.28 tT=11.86/12.61 ms
+بصابرين            oldQ=15    oldT=24    oldU=24    | GTq=15    newQ=15    missQ=0 remQ=0 | GTt=24    newT=24    missT=0 | newU=24    tQ=2.02/2.14 tT=11.75/11.85 ms
+انت                oldQ=252   oldT=1329  oldU=1329  | GTq=237   newQ=237   missQ=0 remQ=30 | GTt=1046  newT=1046  missT=0 | newU=1046  tQ=8.12/8.36 tT=298.67/308.51 ms
+سم                 oldQ=409   oldT=1216  oldU=1216  | GTq=406   newQ=406   missQ=0 remQ=3 | GTt=1142  newT=1142  missT=0 | newU=1142  tQ=10.17/10.60 tT=183.63/189.19 ms
+تابا               oldQ=13    oldT=38    oldU=38    | GTq=1     newQ=1     missQ=0 remQ=12 | GTt=2     newT=2     missT=0 | newU=2     tQ=1.89/1.92 tT=31.65/41.88 ms
+الصلاه             oldQ=63    oldT=340   oldU=340   | GTq=63    newQ=63    missQ=0 remQ=0 | GTt=340   newT=340   missT=0 | newU=340   tQ=3.06/4.24 tT=91.43/161.86 ms
+صلاه               oldQ=63    oldT=340   oldU=340   | GTq=63    newQ=63    missQ=0 remQ=0 | GTt=340   newT=340   missT=0 | newU=340   tQ=2.89/3.03 tT=71.64/78.41 ms
+مؤمنون             oldQ=34    oldT=346   oldU=346   | GTq=34    newQ=34    missQ=0 remQ=0 | GTt=346   newT=346   missT=0 | newU=346   tQ=2.39/2.57 tT=57.39/67.48 ms
+بالغيب             oldQ=48    oldT=140   oldU=140   | GTq=48    newQ=48    missQ=0 remQ=0 | GTt=140   newT=140   missT=0 | newU=140   tQ=2.29/2.44 tT=31.66/33.27 ms
+بصلاه              oldQ=0     oldT=3     oldU=3     | GTq=63    newQ=63    missQ=0 remQ=0 | GTt=340   newT=340   missT=0 | newU=340   tQ=2.69/2.86 tT=75.01/83.14 ms
+كانت               oldQ=39    oldT=425   oldU=425   | GTq=39    newQ=39    missQ=0 remQ=0 | GTt=425   newT=425   missT=0 | newU=425   tQ=2.05/2.08 tT=112.63/116.07 ms
+الذين يؤمنون       oldQ=42    oldT=116   oldU=116   | GTq=42    newQ=42    missQ=0 remQ=0 | GTt=116   newT=116   missT=0 | newU=116   tQ=5.16/5.74 tT=52.90/66.15 ms
+بالصلاه والزكاه    oldQ=26    oldT=63    oldU=63    | GTq=26    newQ=26    missQ=0 remQ=0 | GTt=63    newT=63    missT=0 | newU=63    tQ=4.27/4.59 tT=33.10/38.17 ms
+مؤمنين             oldQ=137   oldT=823   oldU=823   | GTq=142   newQ=142   missQ=0 remQ=0 | GTt=829   newT=829   missT=0 | newU=829   tQ=5.36/6.00 tT=164.57/194.98 ms
+للمتقين            oldQ=43    oldT=137   oldU=137   | GTq=43    newQ=43    missQ=0 remQ=0 | GTt=137   newT=137   missT=0 | newU=137   tQ=2.39/2.51 tT=33.19/35.92 ms
+تاب                oldQ=99    oldT=486   oldU=486   | GTq=33    newQ=33    missQ=0 remQ=66 | GTt=210   newT=210   missT=0 | newU=210   tQ=4.85/5.74 tT=233.05/295.54 ms
+عد                 oldQ=343   oldT=2413  oldU=2413  | GTq=101   newQ=101   missQ=0 remQ=242 | GTt=1385  newT=1385  missT=0 | newU=1385  tQ=14.99/16.73 tT=839.04/1180.87 ms
+رد                 oldQ=30    oldT=454   oldU=454   | GTq=19    newQ=19    missQ=0 remQ=11 | GTt=327   newT=327   missT=0 | newU=327   tQ=1.97/2.05 tT=160.86/174.08 ms
+لا                 oldQ=1451  oldT=4959  oldU=4959  | GTq=1425  newQ=1425  missQ=0 remQ=64 | GTt=4898  newT=4898  missT=0 | newU=4898  tQ=36.76/44.66 tT=560.78/863.32 ms
+يم                 oldQ=229   oldT=1693  oldU=1693  | GTq=134   newQ=134   missQ=0 remQ=100 | GTt=1121  newT=1121  missT=0 | newU=1121  tQ=8.42/8.47 tT=436.42/517.26 ms
+ذين                oldQ=927   oldT=1916  oldU=1916  | GTq=0     newQ=0     missQ=0 remQ=927 | GTt=0     newT=0     missT=0 | newU=0     tQ=35.45/35.97 tT=823.55/981.92 ms
+كنا                oldQ=81    oldT=184   oldU=184   | GTq=81    newQ=81    missQ=0 remQ=0 | GTt=183   newT=183   missT=0 | newU=183   tQ=2.86/3.06 tT=33.85/35.65 ms
+الرحمن             oldQ=58    oldT=249   oldU=249   | GTq=58    newQ=58    missQ=0 remQ=0 | GTt=249   newT=249   missT=0 | newU=249   tQ=2.45/2.64 tT=60.19/79.47 ms
+الجنه              oldQ=75    oldT=556   oldU=556   | GTq=75    newQ=75    missQ=0 remQ=0 | GTt=553   newT=553   missT=0 | newU=553   tQ=2.93/3.27 tT=69.85/75.02 ms
+موسي               oldQ=131   oldT=452   oldU=452   | GTq=131   newQ=131   missQ=0 remQ=0 | GTt=452   newT=452   missT=0 | newU=452   tQ=3.23/3.32 tT=33.23/33.52 ms
+الصبر              oldQ=36    oldT=219   oldU=219   | GTq=36    newQ=36    missQ=0 remQ=0 | GTt=218   newT=218   missT=0 | newU=218   tQ=2.03/2.14 tT=63.97/69.83 ms
+الذين              oldQ=927   oldT=1916  oldU=1916  | GTq=928   newQ=928   missQ=0 remQ=0 | GTt=1918  newT=1918  missT=0 | newU=1918  tQ=11.87/11.97 tT=212.68/272.99 ms
+يوم                oldQ=411   oldT=1235  oldU=1235  | GTq=412   newQ=412   missQ=0 remQ=0 | GTt=1234  newT=1234  missT=0 | newU=1234  tQ=7.08/7.64 tT=134.32/143.37 ms
+قالوا              oldQ=315   oldT=621   oldU=621   | GTq=315   newQ=315   missQ=0 remQ=0 | GTt=621   newT=621   missT=0 | newU=621   tQ=4.75/4.92 tT=86.99/90.73 ms
+ربنا               oldQ=98    oldT=171   oldU=171   | GTq=98    newQ=98    missQ=0 remQ=0 | GTt=171   newT=171   missT=0 | newU=171   tQ=2.78/2.84 tT=32.51/41.97 ms
+الارض              oldQ=444   oldT=1058  oldU=1058  | GTq=444   newQ=444   missQ=0 remQ=1 | GTt=1053  newT=1053  missT=0 | newU=1053  tQ=9.29/9.89 tT=142.66/183.05 ms
+كتاب               oldQ=231   oldT=604   oldU=604   | GTq=232   newQ=232   missQ=0 remQ=0 | GTt=602   newT=602   missT=0 | newU=602   tQ=5.25/5.48 tT=115.69/125.47 ms
+ايمان              oldQ=74    oldT=1186  oldU=1186  | GTq=76    newQ=76    missQ=0 remQ=0 | GTt=1186  newT=1186  missT=0 | newU=1186  tQ=4.22/6.07 tT=229.66/252.56 ms
+قال                oldQ=788   oldT=3079  oldU=3079  | GTq=788   newQ=788   missQ=0 remQ=0 | GTt=3079  newT=3079  missT=0 | newU=3079  tQ=8.67/9.54 tT=500.87/539.76 ms
+ما                 oldQ=1758  oldT=5230  oldU=5230  | GTq=1765  newQ=1765  missQ=0 remQ=0 | GTt=5229  newT=5229  missT=0 | newU=5229  tQ=30.26/30.67 tT=438.40/485.22 ms
+الصابرين           oldQ=15    oldT=24    oldU=24    | GTq=15    newQ=15    missQ=0 remQ=0 | GTt=24    newT=24    missT=0 | newU=24    tQ=3.11/3.19 tT=10.95/11.51 ms
+زكاه               oldQ=33    oldT=97    oldU=97    | GTq=33    newQ=33    missQ=0 remQ=0 | GTt=97    newT=97    missT=0 | newU=97    tQ=2.49/2.85 tT=24.88/25.68 ms
+الغيب              oldQ=48    oldT=140   oldU=140   | GTq=48    newQ=48    missQ=0 remQ=0 | GTt=140   newT=140   missT=0 | newU=140   tQ=4.57/4.96 tT=44.00/54.04 ms
+
+FP انت: كانت 4:103 in new=False in GT=False
+FP سم: بسم 1:1 in new=False in GT=False
+FP تابا: كتابا 4:103 in new=False in GT=False
+
+REFS بالصلاه: {'(2, 3)': True, '(2, 43)': True, '(2, 153)': True, '(4, 103)': True}
+REFS بصابرين: {'(2, 155)': True}
+
+SHORT موسي: old(A)=452 new_unscoped=452 diff=+0 (newQ=131 newT=452, oldQ=131 oldT=452)
+SHORT يوم: old(A)=1235 new_unscoped=1234 diff=-1 (newQ=412 newT=1234, oldQ=411 oldT=1235)
+SHORT قال: old(A)=3079 new_unscoped=3079 diff=+0 (newQ=788 newT=3079, oldQ=788 oldT=3079)
+SHORT ما: old(A)=5230 new_unscoped=5229 diff=-1 (newQ=1765 newT=5229, oldQ=1758 oldT=5230)
+
+integrity: db_sha_before=3be30a6e0de12e47699834e10d0589cb6eb23bc6324bc8099db989dfb3fe373c
+integrity: db_sha_after =3be30a6e0de12e47699834e10d0589cb6eb23bc6324bc8099db989dfb3fe373c unchanged=True
+WROTE fts3_results.json
